@@ -54,6 +54,8 @@ website:
           - pages/fisheries_dashboard/fisheries_dashboard_en.qmd
           - pages/household_survey/household_survey_en.qmd
           - pages/socioeco_dashboard/socioeco_dashboard_en.qmd
+          - pages/spatial_data/spatial_data_en.qmd
+          - pages/ecological_data/ecological_data_en.qmd
       - section: pages/index/index_id.qmd
         contents: 
           - pages/quick_guide/quick_guide_id.qmd
