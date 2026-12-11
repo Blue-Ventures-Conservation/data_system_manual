@@ -16,3 +16,5 @@ library(knitr)
 ```
 
 ## Overview
+
+The purpose of this guide is to introduce the types of ecological data used to assess and monitor the health of marine and coastal ecosystems, including coral reefs, seagrasses, and mangroves. This guide provides an overview of ecological metrics and indicators, field data collection methods, and data submission and validation processes. It also introduces the tools available for analyzing ecological data to enable partners and communities to use the information for management planning.

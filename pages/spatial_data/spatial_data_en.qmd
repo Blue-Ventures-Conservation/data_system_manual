@@ -15,4 +15,6 @@ library(knitr)
 
 ```
 
-## Data Overview 
+## Overview
+
+The purpose of this guide is to introduce the types of spatial data used in Blue Ventures' data system, including locally managed marine areas (LMMAs), fishing grounds, and marine habitats. This guide provides an overview of spatial data collection methods, submission and validation processes, and supporting tools and resources for users. It also describes how spatial data can be visualized and used by partners and communities to inform fisheries management and planning.
