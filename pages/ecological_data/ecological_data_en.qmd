@@ -1,0 +1,74 @@
+---
+title: Ecological Monitoring
+echo: false
+output: false
+---
+
+```{r}
+library(shiny.i18n)
+library(rmarkdown)
+library(knitr)
+# i18n <- Translator$new(translation_csvs_path = "data")
+# i18n$set_translation_language("en")
+# i18n
+
+
+```
+
+## Overview
+
+This guide provides resources on the ecological data monitoring protocols used to assess coral reefs, seagrasses, and mangroves. It provides an overview of data collection processes and tools, with links to the Fisheries and Spatial Dashboards available for analyzing and visualizing ecological data.
+
+## Ecological Data Types
+
+Ecological data monitoring focuses on describing the health coral reefs, seagrasses, and mangroves, including metrics for fish and invertebrate communities.
+
+- Habitat condition & structure – What is the state of the habitat?
+
+- Community composition – Which species are present?
+
+- Abundance, biomass & productivity – How much is there and what ecological functions does it provide?
+
+- Recruitment & regeneration – Are populations replacing themselves?
+
+- Disturbance & recovery – Are there signs of stress, damage, or recovery?
+
+## Data Collection
+
+There are established data collection protocols and tools for ecological monitoring. Once data is collected and submitted through the appropriate tools, the results are visualized on BV's fisheries dashboard.
+
+**Coral reef**
+
+- Field assessments: manta rows and point intersect transects for benthic cover; random quadrats for recruitment and bleaching; belt transects for invertebrate and fish abundance and biomass
+
+- Tools: Mermaid and Kobo
+
+**Seagrass**
+
+- Field assessments: transect-based quadrats for segrass cover; belt transects for invertebrate and fish abundance and biomass
+
+- Tools: Mermaid and Kobo
+
+**Mangrove**
+
+- Field assessments: permanent plots for mangrove health and restoration progress; distance sampling and nested subplots for invertebrate abundance and biomass
+
+- Tools: MonMang and Kobo
+
+## Resources
+
+Ecological monitoring guides: field protocols and data interpretation
+
+- [Ecological monitoring plan template](https://docs.google.com/document/d/14ol8ipFR5ovDWsiu_eEsF2gYTXCSuo-GS9R6rUjXsPQ/edit?tab=t.0)
+
+- [Mangrove, seagrass, and coral reef assessment guides](https://drive.google.com/drive/u/0/folders/1k77t1U2_j8xOosvcuS5vc1-dJwWuMJcE)
+
+- [Sample size calculator](https://docs.google.com/spreadsheets/d/1FqgHvUFSeD-Ts2XCq7vOP8Ez_NwbVpHsN5Xb8OSjK1c/edit?gid=1780563138#gid=1780563138)
+
+Dashboards: analyzing and visualizing data
+
+- [Fisheries dashboard](https://blueventures.shinyapps.io/fisheries-dashboard-v2/)
+
+  - [Guidance page](https://blue-ventures-conservation.github.io/data_system_manual/pages/fisheries_dashboard/fisheries_dashboard_en.html)
+
+- [Spatial dashboard](https://blueventures.shinyapps.io/fisheries-dashboard-v2/)
