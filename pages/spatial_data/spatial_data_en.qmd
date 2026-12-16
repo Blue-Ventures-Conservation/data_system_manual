@@ -17,4 +17,35 @@ library(knitr)
 
 ## Overview
 
-The purpose of this guide is to introduce the types of spatial data used in Blue Ventures' data system, including locally managed marine areas (LMMAs), fishing grounds, and marine habitats. This guide provides an overview of spatial data collection methods, submission and validation processes, and supporting tools and resources for users. It also describes how spatial data can be visualized and used by partners and communities to inform fisheries management and planning.
+The purpose of this guide is to introduce the types of spatial data used in Blue Ventures' data system, including locally managed marine areas (LMMAs), fishing grounds, and marine habitats. This guide provides an overview of these data types, data collection and submission processes, and supporting tools and resources for users.
+
+## Spatial Data Types
+
+There are three main types of spatial data:
+
+1.  **Management boundaries** describe LMMAs and their management measures. See [Management Ref guidance page](https://blue-ventures-conservation.github.io/data_system_manual/pages/management_ref/management_ref_en.html) for more information. Users submit these boundaries.
+
+2.  **Fishing grounds** describe areas where communities fish at. Users submit these boundaries.
+
+3.  **Habitat extents** describe distributions of coral, seagrass, and mangrove habitats. Global distributions originate from the datasets Allen Coral Atlas and Global Mangrove Watch. Users can also submit habitat data.
+
+Other types of spatial data are provided through surveys done via Kobo, such as latitude and longitude coordinates of Surveillance Survey.
+
+## Data Collection
+
+Users can collect data from the field, through mapping software, or from existing external sources.
+
+- **Field Collection**: User can collect their own data via GPS devices, mobile applications, or drones (gpx, csv, tif, shp, kml).
+
+- **Manual Digitization**: Users can generate spatial data by digitizing features in GIS software such as QGIS or Google Earth Engine (kmz/kml, shp, gpkg) or create hand-drawn maps (png).
+
+- **Existing Spatial Datasets**: Data can be acquired from external sources such as government agencies, partners, research institutions, and other organizations or applications (GEM app).
+
+## Data Submission
+
+Data should be submitted through our [Google Form](https://docs.google.com/forms/d/1xAnj9xlVl8DOTEmE4El3RhE7BTwM9xkWXgHdYEUGCGI/viewform?edit_requested=true) so that it is received by the Spatial Ecology team for processing. To include all the necessary information with your submitted data, please ensure that the fields in your dataset match the ones outlined in the [relevant template.](https://drive.google.com/drive/folders/1Tm_JMEjsZGvOhNrBiNILvLoGfNN7s117) Once the data is processed, it is uploaded and visualized on the BV Spatial Dashboard.
+
+## Resources
+
+- [Checklist for submitting management boundaries](https://docs.google.com/document/d/1ylwrkgSPpgdVrhO0ieVNdBtieHwgzLK5wjJ4YG0JptE/edit?tab=t.0)
+- [Spatial dashboard](https://blueventures.shinyapps.io/fisheries-dashboard-v2/)
